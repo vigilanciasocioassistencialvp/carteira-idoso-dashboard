@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carteira do Idoso — Vale do Paraíso/RO</title>
+<style>
+:root{--ceu:#8FC3E9;--ceu-escuro:#2E7FC2;--ceu-profundo:#17456B;--tomate:#FF6347;--girassol:#FFD23F;--fundo:#EAF4FB;--texto:#16324A;--cinza:#5A6B7A;--borda:#C9DCEC}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--fundo);color:var(--texto)}
+header{background:linear-gradient(135deg,#17456B,#2E7FC2);color:#fff;padding:28px 20px 24px;text-align:center}
+header .kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--girassol);font-weight:700}
+header h1{margin:8px 0 4px;font-size:30px;line-height:1.15}
+header h1 span{color:var(--girassol)}
+header p{margin:4px 0 0;color:#D6E8F7;font-size:15px}
+.badge{display:inline-block;margin-top:14px;background:var(--girassol);color:#17456B;font-weight:800;padding:7px 16px;border-radius:999px;font-size:14px}
+main{max-width:980px;margin:0 auto;padding:18px 14px 30px}
+.intro{background:#fff;border:1px solid var(--borda);border-left:6px solid var(--tomate);border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.55;margin:6px 0 16px}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.sum{background:#fff;border:1px solid var(--borda);border-radius:10px;padding:14px;text-align:center}
+.sum .n{font-size:30px;font-weight:800;color:var(--tomate)}
+.sum .n.azul{color:var(--ceu-escuro)}
+.sum .l{font-size:13px;color:var(--cinza);margin-top:2px;line-height:1.35}
+.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0 16px}
+.filters span{font-weight:700;font-size:14px}
+.filters button{border:2px solid var(--ceu-escuro);background:#fff;color:var(--ceu-escuro);font-weight:700;padding:7px 16px;border-radius:999px;cursor:pointer;font-size:14px}
+.filters button.active{background:var(--tomate);border-color:var(--tomate);color:#fff}
+.card{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:18px;margin-bottom:18px}
+.sec-head{display:flex;gap:12px;align-items:flex-start}
+.sec-num{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--ceu-profundo);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px}
+.sec-head h2{margin:2px 0 4px;font-size:19px;line-height:1.3}
+.sec-note{margin:0;font-size:13.5px;color:var(--cinza);line-height:1.5}
+.headlines{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.hl{background:var(--fundo);border:1px solid var(--borda);border-radius:10px;padding:10px 14px;min-width:120px}
+.hl-num{font-size:24px;font-weight:800;color:var(--tomate)}
+.hl-num.azul{color:var(--ceu-escuro)}
+.hl-lab{font-size:12.5px;color:var(--cinza);line-height:1.35}
+.missing{color:#8A6D00;background:#FFF6C9;border:1px solid #F0D96A;border-radius:8px;padding:8px 12px;font-size:13.5px}
+.total-note{font-size:13.5px;color:var(--cinza)}
+.chart{margin:10px 0 4px}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin:6px 0 2px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+th,td{padding:7px 8px;border-bottom:1px solid #E3EEF7;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--ceu-profundo);color:#fff}
+tbody tr:nth-child(even){background:#F4F9FD}
+td.sem{color:#9A6B00;font-style:italic}
+tfoot td{font-weight:800;background:#FFF6C9}
+.src{font-size:13px;margin:10px 0 0}
+.src a{color:var(--ceu-escuro);font-weight:700}
+footer{background:var(--ceu-profundo);color:#D6E8F7;padding:22px 20px 26px;font-size:13.5px;line-height:1.6}
+footer .wrap{max-width:980px;margin:0 auto}
+footer h3{color:#fff;margin:0 0 6px;font-size:15px}
+footer a{color:var(--girassol)}
+footer ul{margin:8px 0 0;padding-left:18px}
+footer li{margin:3px 0}
+@media(max-width:640px){.summary{grid-template-columns:repeat(2,1fr)}header h1{font-size:24px}.sec-head h2{font-size:17px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Observatório Socioassistencial de Vale do Paraíso/RO</div>
+  <h1>Carteira do <span>Idoso</span> — Vale do Paraíso/RO</h1>
+  <p>Carteira da Pessoa Idosa · Vigilância Socioassistencial · SEMTAS</p>
+  <div class="badge">Dados de setembro de 2026</div>
+</header>
+<main>
+  <div class="intro"><b>Como ler:</b> <b>Emitidas por mês</b> é fluxo — carteiras novas emitidas naquele mês, e a soma dos meses é o total do período. <b>Válidas</b> é estoque — carteiras ativas no fim de cada mês; os meses nunca são somados e não há total acumulado. Meses sem linha na fonte aparecem como <i>sem registro</i>, nunca como zero. Zeros que estão na fonte (por exemplo, 100 anos ou mais) aparecem como 0.</div>
+  <div class="summary">
+    <div class="sum"><div class="n">5</div><div class="l">carteiras emitidas em setembro de 2026</div></div>
+    <div class="sum"><div class="n">143</div><div class="l">carteiras emitidas no período (jun/2025–set/2026)</div></div>
+    <div class="sum"><div class="n azul">328</div><div class="l">carteiras válidas em setembro de 2026</div></div>
+    <div class="sum"><div class="n azul">+51</div><div class="l">válidas de dez/2025 (277) a set/2026 (328)</div></div>
+  </div>
+  <div class="filters"><span>Filtrar por ano:</span>
+    <button data-year="all" class="active" onclick="setYear('all',this)">Todos</button>
+    <button data-year="2025" onclick="setYear('2025',this)">2025</button>
+    <button data-year="2026" onclick="setYear('2026',this)">2026</button>
+  </div>
+
+<section class="card" id="sec1">
+  <div class="sec-head"><span class="sec-num">1</span>
+    <div><h2>Total de carteiras emitidas por mês</h2><p class="sec-note">Fluxo mensal: cada mês conta as carteiras novas emitidas naquele mês. A soma dos meses é o total do período.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">5</div><div class="hl-lab">emitidas em setembro de 2026</div></div><div class="hl"><div class="hl-num">143</div><div class="hl-lab">emitidas no período (jun/2025–set/2026)</div></div><div class="hl"><div class="hl-num">8,9</div><div class="hl-lab">média mensal</div></div><div class="hl"><div class="hl-num">16</div><div class="hl-lab">maior mês: março de 2026</div></div><div class="hl"><div class="hl-num">4</div><div class="hl-lab">menor mês: agosto de 2026</div></div></div>
+  <p class="total-note">Total do período (soma dos meses): <b>143 carteiras</b>.</p>
+  <div class="chart" id="chart1"></div>
+  <div class="table-wrap"><table id="table1"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJWvm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq1tiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpuyoaW8np7arG2%2Bpp93zvYUsFah3MGVXK1Vouirrm6bknfCp9%2Ben8b1rvfjC9ip9amIyrOpkg%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec2">
+  <div class="sec-head"><span class="sec-num">2</span>
+    <div><h2>Total de carteiras válidas</h2><p class="sec-note">Estoque: fotografia das carteiras ativas no fim de cada mês. Os meses nunca são somados e não há total acumulado.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">328</div><div class="hl-lab">válidas em setembro de 2026</div></div><div class="hl"><div class="hl-num">277 → 328</div><div class="hl-lab">de dezembro de 2025 a setembro de 2026</div></div><div class="hl"><div class="hl-num">+51</div><div class="hl-lab">carteiras a mais (+18,4%)</div></div><div class="hl"><div class="hl-num">327</div><div class="hl-lab">em agosto de 2026</div></div></div>
+  <p class="missing">⚠ Fevereiro, junho e julho de 2026 não têm registro na fonte.</p>
+  <div class="chart" id="chart2"></div>
+  <div class="table-wrap"><table id="table2"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfj5mvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq1uiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRjmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XocbVlNZdl8KbkJWuvJqj65rAbpuOd7GY3bCivpuWmKu7llrv%2FO66oJG41Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec3">
+  <div class="sec-head"><span class="sec-num">3</span>
+    <div><h2>Carteiras válidas — por sexo do beneficiário</h2><p class="sec-note">Estoque: carteiras ativas no fim de cada mês, por sexo. Os meses nunca são somados.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">160</div><div class="hl-lab">homens (48,8%)</div></div><div class="hl"><div class="hl-num">168</div><div class="hl-lab">mulheres (51,2%)</div></div><div class="hl"><div class="hl-num">328</div><div class="hl-lab">válidas em setembro de 2026</div></div></div>
+  <p class="missing">⚠ Fevereiro, junho e julho de 2026 não têm registro na fonte.</p>
+  <div class="chart" id="chart3"></div>
+  <div class="table-wrap"><table id="table3"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfj5qvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq1xiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnFsmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBpiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6t8PjNnM6epn2obZahtpqg4py2EdifwNCmiqWiyuC7p1%2BW%2BPTmnr%2B9V5G8gXbLr6fC5L%2BVr2iZm5mJssGqnLiBfM6spr6bw%2FfdtJ6e2qxte1ePvM%2BY0KaWxj7upqWpqFrmrrm2nJ%2B81Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec4">
+  <div class="sec-head"><span class="sec-num">4</span>
+    <div><h2>Carteiras emitidas por mês — por tipo de emissão</h2><p class="sec-note">Fluxo mensal: carteiras novas emitidas pelo próprio beneficiário ou pelo CRAS.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">2</div><div class="hl-lab">pelo próprio beneficiário em set/2026</div></div><div class="hl"><div class="hl-num">3</div><div class="hl-lab">pelo CRAS em set/2026</div></div><div class="hl"><div class="hl-num">5</div><div class="hl-lab">pelo próprio beneficiário no período</div></div><div class="hl"><div class="hl-num">138</div><div class="hl-lab">pelo CRAS no período</div></div></div>
+  
+  <div class="chart" id="chart4"></div>
+  <div class="table-wrap"><table id="table4"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJmvm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq9viLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNqmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBqiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6cmsDVnM6epn3rvKZctfjk7Fm9s6Ocd9GlLfCjz%2BS8VJ6to5%2FforC3%2Bs7JyqKNi%2FYX6LKmq2iZn5l8rsCrksDTlN1dl76bnZmvu6SbmYKxvaqOd8ag07GcwdzAVKy3p1rm%2FPfBV528zaKKgIWeznB4nbyWWt5Ztb2pjnfFmIqep9LcuZ22qfjhPNy8yqdo092vpQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec5">
+  <div class="sec-head"><span class="sec-num">5</span>
+    <div><h2>Carteiras válidas — por tipo de emissão</h2><p class="sec-note">Estoque: carteiras ativas no fim de cada mês, por tipo de emissão. Os meses nunca são somados.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">9</div><div class="hl-lab">próprio usuário (2,7%)</div></div><div class="hl"><div class="hl-num">319</div><div class="hl-lab">CRAS (97,3%)</div></div><div class="hl"><div class="hl-num">328</div><div class="hl-lab">válidas em setembro de 2026</div></div></div>
+  <p class="missing">⚠ Fevereiro, junho e julho de 2026 não têm registro na fonte.</p>
+  <div class="chart" id="chart5"></div>
+  <div class="table-wrap"><table id="table5"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJOvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq9xiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNsmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBpiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6t8PjNnM6epn2obZmpsaitPNy8bqeSw9BT2q%2F2EOu%2Fnatoqq3u%2FO7AoJx6r%2FYkqpjP6m2YoWh4m%2ButsrepjsqBl8tdg8LuwKOdaH6e6Kyubq3w%2BM2czp6mfahtmamxqK083Lxup5LD0FOtj3SwnpGVsKlVn5mhvMCYTbvGU8uxqL7ntq6dC9z9HKjJvnKp091u&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec6">
+  <div class="sec-head"><span class="sec-num">6</span>
+    <div><h2>Carteiras emitidas por mês — por sexo do beneficiário</h2><p class="sec-note">Fluxo mensal: carteiras novas emitidas para homens e mulheres.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">3</div><div class="hl-lab">homens em set/2026</div></div><div class="hl"><div class="hl-num">2</div><div class="hl-lab">mulheres em set/2026</div></div><div class="hl"><div class="hl-num">70</div><div class="hl-lab">homens no período</div></div><div class="hl"><div class="hl-num">73</div><div class="hl-lab">mulheres no período</div></div></div>
+  
+  <div class="chart" id="chart6"></div>
+  <div class="table-wrap"><table id="table6"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJavm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq1viLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnFqmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBqiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6cmsDVnM6epn3rvKZctfjk7Fm9r6mOd8OY2KKZxt629926nqnsWbG9V6C82aKKqpTQ3sKgpbakXcf8B7ucn8aBl89ddr7twZmlupatmZ2uboeSytSiy118werAlVytoqPtorGvqk3H0KWKqvYH7m2knbqWWtueu7OdlrrK9guvnL7ubZiraKif8ahttJyawM%2Bc2KxWodzBlVytVaLoq65um5J3wqffnp%2FG9a734wvYqfWpiMqzqZI%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec7">
+  <div class="sec-head"><span class="sec-num">7</span>
+    <div><h2>Carteiras válidas — por faixa etária do beneficiário</h2><p class="sec-note">Estoque: carteiras ativas no fim de cada mês, por faixa etária. Os meses nunca são somados. A faixa de 100 anos ou mais é 0 em todos os meses — é zero real da fonte.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">188</div><div class="hl-lab">60 a 69 anos (57,3%)</div></div><div class="hl"><div class="hl-num">114</div><div class="hl-lab">70 a 79 anos (34,8%)</div></div><div class="hl"><div class="hl-num">24</div><div class="hl-lab">80 a 89 anos (7,3%)</div></div><div class="hl"><div class="hl-num">2</div><div class="hl-lab">90 a 99 anos (0,6%)</div></div><div class="hl"><div class="hl-num">0</div><div class="hl-lab">100 anos ou mais</div></div></div>
+  <p class="missing">⚠ Fevereiro, junho e julho de 2026 não têm registro na fonte.</p>
+  <div class="chart" id="chart7"></div>
+  <div class="table-wrap"><table id="table7"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJGvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq9qiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNlmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq9siLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNnmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq9uiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRjmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpvD9920np7arG17V4%2B8z5jQppbGPu6mpbeoWt6nwcCcTY2RU89daZabrqKru1iIPPO6s6mcd8WYioCUz%2B%2Byna6pqFrdmm2enKDK0JSKhpfM7q5UsgvWpuKdrsFXWnfDmNiimcbetvfdup6p7FmyvKufvIFqml2YfbKGVJ22pK2chxAIpJLJ0FPOolOg3L%2BoobGnm%2BxZsa9XfbzUptmeU6bfvKedaKv9GqW2spigd45TzKKhwuG2l6UL1qziqMBunJvL05iKdWN94G1sdWiWqOiscJz658TGpdldl8KbkJWuvJqj65rAbpuOd7GY3bCivpuWmKu7llrv%2FO66oJG41FOXXZXC6bKapaue%2FRqrtr2qTbzPp9yiU5arbZlcgW5a2qe8wVp7Ghugz6%2Bifd%2ByVH%2Bpp67eor%2Bvqk27wlO6oqbQ6q5UhaykrdpZwxHYmcDFlN1dYH3dsqKhrp6d4vzuwKCcyoGW2apTjqt9VJ22pK2ZqMJupI7A1Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec8">
+  <div class="sec-head"><span class="sec-num">8</span>
+    <div><h2>Carteiras emitidas por mês — por faixa etária do beneficiário</h2><p class="sec-note">Fluxo mensal: carteiras novas emitidas por faixa etária. A faixa de 100 anos ou mais é 0 em todos os meses — é zero real da fonte.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">5</div><div class="hl-lab">60 a 69 anos em set/2026</div></div><div class="hl"><div class="hl-num">0</div><div class="hl-lab">70 a 79, 80 a 89, 90 a 99 e 100+ em set/2026</div></div><div class="hl"><div class="hl-num">89</div><div class="hl-lab">60 a 69 anos no período</div></div><div class="hl"><div class="hl-num">43</div><div class="hl-lab">70 a 79 anos no período</div></div><div class="hl"><div class="hl-num">10</div><div class="hl-lab">80 a 89 anos no período</div></div><div class="hl"><div class="hl-num">1</div><div class="hl-lab">90 a 99 anos no período</div></div></div>
+  
+  <div class="chart" id="chart8"></div>
+  <div class="table-wrap"><table id="table8"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJevm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq5piLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq5riLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJmmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq5tiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpuyoaW8np7arG2%2Bpp93zvYUsFPN3L%2BVXKqaqN6ftrGg8PjTnNmwU8LpwaahaGtqmZ5thHBNuM%2Bi3WCBIDW6ma63VZ7eWZCvqaG8yqXLsFPB3G2EobuoqdpZlrKmoLiBmNemp8bfrqdcuKSsmaYQ%2BKpNx8Kly12VwumymqWrnv0aq7a9qk28z6fcolOUq22ZXH9uWtqnvMFaexoboM%2Bvon3fslR%2Fqaeu3qK%2Fr6pNu8JTuqKm0OquVIWspK3aWbK7oKHAxZTdXaPM7W2h%2F%2FKoWumav69Xj7zPmNCmlsY%2B7qalt6ha3qfBwJxNj5FTz11rlpuuoqu7WIg887qzqZx3xZiKgJTP77KdrqmoWt2abZ6coMrQlIqGl8zurlShtZ6u4p2uwVedxtNT1wDd0Ju9la6pVZzep7K0oJDAJNTcpqLQm7KisLqaWrJpbbNXZpCBlNispoDJEO6praepmZ2ybnqOydWY06%2BU0JuxlVyYmq3sqK5ugJHG1JSKoqDG77aYnbtVquirbbv618qBo8uvlH3dsqKhrp6d4vzuwKCcyoGW2apTjqt9VJ22pK2ZqMJupI7A1Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec9">
+  <div class="sec-head"><span class="sec-num">9</span>
+    <div><h2>Carteiras emitidas por mês — por faixa de renda familiar do beneficiário</h2><p class="sec-note">Fluxo mensal: carteiras novas emitidas por faixa de renda familiar per capita.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">1</div><div class="hl-lab">em situação de pobreza em set/2026</div></div><div class="hl"><div class="hl-num">0</div><div class="hl-lab">de baixa renda em set/2026</div></div><div class="hl"><div class="hl-num">4</div><div class="hl-lab">acima de meio salário-mínimo em set/2026</div></div><div class="hl"><div class="hl-num">4</div><div class="hl-lab">pobreza no período</div></div><div class="hl"><div class="hl-num">12</div><div class="hl-lab">baixa renda no período</div></div><div class="hl"><div class="hl-num">127</div><div class="hl-lab">acima de meio salário-mínimo no período</div></div></div>
+  
+  <div class="chart" id="chart9"></div>
+  <div class="table-wrap"><table id="table9"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJivm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq5uiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJpmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq5wiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpuyoaW8np7arG2%2Bpp93zvYUsFPN3L%2BVXKqaqN6ftrGg8PjTnNmwU8LobaelvKqbPOAQ8aZNu8ZT2qyVz%2BDHlV%2BW%2BPTmnr%2B9V5G8gXbLr6fC5L%2BVr2iZm5mJssGqnLiBfM6spr6bsqGlvJ6e2qxtvqafd872FLBTzdy%2FlVyqmqjen7axoPD405zZsFPB4G2WnbGtm5mrsrybjnqv9iSqmM%2FqbZihaHib662yt6mOyoGXy12Dwu7Ao51ofp7orK5unJrA1ZzOnqZ967ymXLX45OxZva%2BpjnfDmNiimcbetvfdup6p7FmwvaRNycahzp5Tw9y6naixlqyZqbLAV5C40ZzenlO%2B3rahnWiZn5mmsremTcrCny3epcbqeqH%2F9aOj5qhwkpihuIGYiqWiz9xtmKFolq7umrm3sY4aCPYNrK%2FNtsmwuIM%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+
+<section class="card" id="sec10">
+  <div class="sec-head"><span class="sec-num">10</span>
+    <div><h2>Carteiras válidas — por faixa de renda familiar do beneficiário</h2><p class="sec-note">Estoque: carteiras ativas no fim de cada mês, por faixa de renda familiar per capita. Os meses nunca são somados.</p></div></div>
+  <div class="headlines"><div class="hl"><div class="hl-num">5</div><div class="hl-lab">em situação de pobreza (1,5%)</div></div><div class="hl"><div class="hl-num">18</div><div class="hl-lab">de baixa renda (5,5%)</div></div><div class="hl"><div class="hl-num">305</div><div class="hl-lab">acima de meio salário-mínimo (93,0%)</div></div></div>
+  <p class="missing">⚠ Fevereiro, junho e julho de 2026 não têm registro na fonte.</p>
+  <div class="chart" id="chart10"></div>
+  <div class="table-wrap"><table id="table10"></table></div>
+  <p class="src">Fonte: <a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJKvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq5xiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJsmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq9piLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRjmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpvD9920np7arG17V4%2B8z5jQppbGPu6mpbeoWt6mbcGgoczC9hEA1sybsZlcuKSc657Hr1p7Ghugz6%2Bifd%2ByVH%2Bpp67eor%2Bvqk27wlO6oqbQ6q5UhaykrdpZwxHYmcDFlN1dYH3dsqKhrp6d4vzuwKCcyoGXz12VvuTFlVy6mqjdmnCc%2BufExqXZXZfCm5CVrryao%2BuawG6bjnexmN2wor6blpiru5Za7%2FzuuqCRuNRTl12VwumymqWrnv0aq7a9qk260KCKr5jL365Uoqmio%2BWirsBXnbzTU82eo8bvrlSdq56n2lmxs1eavMqiirCUyT7upqW3Yqc85ru3pJx6pZTenlPCm7WjrqlVnt5ZrsKsjsPKrcsA2iAevLCsg7G29XQ%3D&ag=m&codigo=110180" target="_blank" rel="noopener">Ver o painel original no VisData</a></p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <h3>Fonte e notas</h3>
+    Fonte: MDS — VisData (VIS DATA 3), painéis da Carteira da Pessoa Idosa, Vale do Paraíso/RO (código IBGE 110180). Dados consultados em 08/12/2026. Painéis de emitidas por mês: 16 meses, de junho de 2025 a setembro de 2026. Painéis de válidas: 7 meses com registro (dez/2025, jan/2026, mar/2026, abr/2026, mai/2026, ago/2026 e set/2026); fev/2026, jun/2026 e jul/2026 não têm registro na fonte. Conferência de setembro de 2026: válidas 328 = 160 homens + 168 mulheres = 9 próprio usuário + 319 CRAS = 188 + 114 + 24 + 2 + 0 (faixas etárias) = 5 + 18 + 305 (faixas de renda); emitidas 5 = 2 próprio + 3 CRAS = 3 homens + 2 mulheres = 5 + 0 + 0 + 0 + 0 (faixas etárias) = 1 pobreza + 0 baixa renda + 4 acima de meio salário-mínimo.
+    <ul>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJWvm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq1tiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpuyoaW8np7arG2%2Bpp93zvYUsFah3MGVXK1Vouirrm6bknfCp9%2Ben8b1rvfjC9ip9amIyrOpkg%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">1. Total de carteiras emitidas por mês</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfj5mvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq1uiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRjmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XocbVlNZdl8KbkJWuvJqj65rAbpuOd7GY3bCivpuWmKu7llrv%2FO66oJG41Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">2. Total de carteiras válidas</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfj5qvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq1xiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnFsmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBpiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6t8PjNnM6epn2obZahtpqg4py2EdifwNCmiqWiyuC7p1%2BW%2BPTmnr%2B9V5G8gXbLr6fC5L%2BVr2iZm5mJssGqnLiBfM6spr6bw%2FfdtJ6e2qxte1ePvM%2BY0KaWxj7upqWpqFrmrrm2nJ%2B81Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">3. Carteiras válidas — por sexo do beneficiário</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJmvm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq9viLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNqmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBqiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6cmsDVnM6epn3rvKZctfjk7Fm9s6Ocd9GlLfCjz%2BS8VJ6to5%2FforC3%2Bs7JyqKNi%2FYX6LKmq2iZn5l8rsCrksDTlN1dl76bnZmvu6SbmYKxvaqOd8ag07GcwdzAVKy3p1rm%2FPfBV528zaKKgIWeznB4nbyWWt5Ztb2pjnfFmIqep9LcuZ22qfjhPNy8yqdo092vpQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">4. Carteiras emitidas por mês — por tipo de emissão</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJOvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq9xiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNsmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBpiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6t8PjNnM6epn2obZmpsaitPNy8bqeSw9BT2q%2F2EOu%2Fnatoqq3u%2FO7AoJx6r%2FYkqpjP6m2YoWh4m%2ButsrepjsqBl8tdg8LuwKOdaH6e6Kyubq3w%2BM2czp6mfahtmamxqK083Lxup5LD0FOtj3SwnpGVsKlVn5mhvMCYTbvGU8uxqL7ntq6dC9z9HKjJvnKp091u&ag=m&codigo=110180" target="_blank" rel="noopener">5. Carteiras válidas — por tipo de emissão</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJavm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq1viLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnFqmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbrBqiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwaya06%2F2JKqYz%2BptmKFoeJvrrbK3qY7KgZfLXYPC7sCjnWh%2Bnuisrm6cmsDVnM6epn3rvKZctfjk7Fm9r6mOd8OY2KKZxt629926nqnsWbG9V6C82aKKqpTQ3sKgpbakXcf8B7ucn8aBl89ddr7twZmlupatmZ2uboeSytSiy118werAlVytoqPtorGvqk3H0KWKqvYH7m2knbqWWtueu7OdlrrK9guvnL7ubZiraKif8ahttJyawM%2Bc2KxWodzBlVytVaLoq65um5J3wqffnp%2FG9a734wvYqfWpiMqzqZI%3D&ag=m&codigo=110180" target="_blank" rel="noopener">6. Carteiras emitidas por mês — por sexo do beneficiário</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJGvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq9qiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNlmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq9siLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnNnmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq9uiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRjmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpvD9920np7arG17V4%2B8z5jQppbGPu6mpbeoWt6nwcCcTY2RU89daZabrqKru1iIPPO6s6mcd8WYioCUz%2B%2Byna6pqFrdmm2enKDK0JSKhpfM7q5UsgvWpuKdrsFXWnfDmNiimcbetvfdup6p7FmyvKufvIFqml2YfbKGVJ22pK2chxAIpJLJ0FPOolOg3L%2BoobGnm%2BxZsa9XfbzUptmeU6bfvKedaKv9GqW2spigd45TzKKhwuG2l6UL1qziqMBunJvL05iKdWN94G1sdWiWqOiscJz658TGpdldl8KbkJWuvJqj65rAbpuOd7GY3bCivpuWmKu7llrv%2FO66oJG41FOXXZXC6bKapaue%2FRqrtr2qTbzPp9yiU5arbZlcgW5a2qe8wVp7Ghugz6%2Bifd%2ByVH%2Bpp67eor%2Bvqk27wlO6oqbQ6q5UhaykrdpZwxHYmcDFlN1dYH3dsqKhrp6d4vzuwKCcyoGW2apTjqt9VJ22pK2ZqMJupI7A1Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">7. Carteiras válidas — por faixa etária do beneficiário</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJevm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq5piLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq5riLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJmmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq5tiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpuyoaW8np7arG2%2Bpp93zvYUsFPN3L%2BVXKqaqN6ftrGg8PjTnNmwU8LpwaahaGtqmZ5thHBNuM%2Bi3WCBIDW6ma63VZ7eWZCvqaG8yqXLsFPB3G2EobuoqdpZlrKmoLiBmNemp8bfrqdcuKSsmaYQ%2BKpNx8Kly12VwumymqWrnv0aq7a9qk28z6fcolOUq22ZXH9uWtqnvMFaexoboM%2Bvon3fslR%2Fqaeu3qK%2Fr6pNu8JTuqKm0OquVIWspK3aWbK7oKHAxZTdXaPM7W2h%2F%2FKoWumav69Xj7zPmNCmlsY%2B7qalt6ha3qfBwJxNj5FTz11rlpuuoqu7WIg887qzqZx3xZiKgJTP77KdrqmoWt2abZ6coMrQlIqGl8zurlShtZ6u4p2uwVedxtNT1wDd0Ju9la6pVZzep7K0oJDAJNTcpqLQm7KisLqaWrJpbbNXZpCBlNispoDJEO6praepmZ2ybnqOydWY06%2BU0JuxlVyYmq3sqK5ugJHG1JSKoqDG77aYnbtVquirbbv618qBo8uvlH3dsqKhrp6d4vzuwKCcyoGW2apTjqt9VJ22pK2ZqMJupI7A1Faunqe%2Bm7JUpLenm5mdsm6YoczCn9O3lCAiENerxKV19bXJiQ%3D%3D&ag=m&codigo=110180" target="_blank" rel="noopener">8. Carteiras emitidas por mês — por faixa etária do beneficiário</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJivm7mj2ejJZmx6amepb3p%2BaGiJkWWgamOWqH1luL5mbq5uiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJpmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq5wiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRkmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpuyoaW8np7arG2%2Bpp93zvYUsFPN3L%2BVXKqaqN6ftrGg8PjTnNmwU8LobaelvKqbPOAQ8aZNu8ZT2qyVz%2BDHlV%2BW%2BPTmnr%2B9V5G8gXbLr6fC5L%2BVr2iZm5mJssGqnLiBfM6spr6bsqGlvJ6e2qxtvqafd872FLBTzdy%2FlVyqmqjen7axoPD405zZsFPB4G2WnbGtm5mrsrybjnqv9iSqmM%2FqbZihaHib662yt6mOyoGXy12Dwu7Ao51ofp7orK5unJrA1ZzOnqZ967ymXLX45OxZva%2BpjnfDmNiimcbetvfdup6p7FmwvaRNycahzp5Tw9y6naixlqyZqbLAV5C40ZzenlO%2B3rahnWiZn5mmsremTcrCny3epcbqeqH%2F9aOj5qhwkpihuIGYiqWiz9xtmKFolq7umrm3sY4aCPYNrK%2FNtsmwuIM%3D&ag=m&codigo=110180" target="_blank" rel="noopener">9. Carteiras emitidas por mês — por faixa de renda familiar do beneficiário</a></li>
+      <li><a href="https://visdata.mds.gov.br/vis/data3/v.php?q[]=oNOhlMHqwGZsemeZ6au8srNfkJKvm7mj2ejJZmx6ameqa3p%2BaGiJkWWgamOWqH1luL5mbq5xiLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnJsmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhX75mbq9piLSYmcrGbtCen9DgiG%2BiqaGt3nSIwayaetdknnRjmOGuoK%2BtcKDapcCzcmi9wp%2Fdom6Y7sKhuJb49Oaev71XkbyBdsuvp8Lkv5WvaJmbmYmywaqcuIF8zqymvpvD9920np7arG17V4%2B8z5jQppbGPu6mpbeoWt6mbcGgoczC9hEA1sybsZlcuKSc657Hr1p7Ghugz6%2Bifd%2ByVH%2Bpp67eor%2Bvqk27wlO6oqbQ6q5UhaykrdpZwxHYmcDFlN1dYH3dsqKhrp6d4vzuwKCcyoGXz12VvuTFlVy6mqjdmnCc%2BufExqXZXZfCm5CVrryao%2BuawG6bjnexmN2wor6blpiru5Za7%2FzuuqCRuNRTl12VwumymqWrnv0aq7a9qk260KCKr5jL365Uoqmio%2BWirsBXnbzTU82eo8bvrlSdq56n2lmxs1eavMqiirCUyT7upqW3Yqc85ru3pJx6pZTenlPCm7WjrqlVnt5ZrsKsjsPKrcsA2iAevLCsg7G29XQ%3D&ag=m&codigo=110180" target="_blank" rel="noopener">10. Carteiras válidas — por faixa de renda familiar do beneficiário</a></li>
+    </ul>
+    <p>Versão pública do Observatório Socioassistencial de Vale do Paraíso/RO.</p>
+  </div>
+</footer>
+<script>
+const DATA = {"sections": [{"num": 1, "slug": "emitidas-total", "kind": "flow", "cats": [{"label": "Carteiras emitidas", "color": "#FF6347"}], "months": ["06/2025", "07/2025", "08/2025", "09/2025", "10/2025", "11/2025", "12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[12], [6], [5], [7], [11], [13], [6], [10], [8], [16], [14], [7], [7], [12], [4], [5]]}, {"num": 2, "slug": "validas-total", "kind": "stock", "cats": [{"label": "Carteiras válidas", "color": "#2E7FC2"}], "months": ["12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[277], [283], null, [293], [301], [305], null, null, [327], [328]]}, {"num": 3, "slug": "validas-sexo", "kind": "stock", "cats": [{"label": "Homens", "color": "#2E7FC2"}, {"label": "Mulheres", "color": "#FF6347"}], "months": ["12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[129, 148], [133, 150], null, [137, 156], [140, 161], [143, 162], null, null, [157, 170], [160, 168]]}, {"num": 4, "slug": "emitidas-tipo-emissao", "kind": "flow", "cats": [{"label": "Pelo próprio beneficiário", "color": "#FFD23F"}, {"label": "Pelo CRAS", "color": "#2E7FC2"}], "months": ["06/2025", "07/2025", "08/2025", "09/2025", "10/2025", "11/2025", "12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[1, 11], [0, 6], [0, 5], [0, 7], [0, 11], [0, 13], [0, 6], [1, 9], [0, 8], [0, 16], [0, 14], [0, 7], [0, 7], [0, 12], [1, 3], [2, 3]]}, {"num": 5, "slug": "validas-tipo-emissao", "kind": "stock", "cats": [{"label": "Emissão pelo próprio usuário", "color": "#FFD23F"}, {"label": "Emissão pelo CRAS", "color": "#2E7FC2"}], "months": ["12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[7, 270], [7, 276], null, [6, 287], [6, 295], [6, 299], null, null, [8, 319], [9, 319]]}, {"num": 6, "slug": "emitidas-sexo", "kind": "flow", "cats": [{"label": "Homens", "color": "#2E7FC2"}, {"label": "Mulheres", "color": "#FF6347"}], "months": ["06/2025", "07/2025", "08/2025", "09/2025", "10/2025", "11/2025", "12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[9, 3], [1, 5], [2, 3], [4, 3], [5, 6], [2, 11], [3, 3], [5, 5], [3, 5], [8, 8], [9, 5], [5, 2], [4, 3], [5, 7], [2, 2], [3, 2]]}, {"num": 7, "slug": "validas-faixa-etaria", "kind": "stock", "cats": [{"label": "60 a 69 anos", "color": "#2E7FC2"}, {"label": "70 a 79 anos", "color": "#FF6347"}, {"label": "80 a 89 anos", "color": "#FFD23F"}, {"label": "90 a 99 anos", "color": "#3D9970"}, {"label": "100 anos ou mais", "color": "#7B5EA7"}], "months": ["12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[162, 92, 21, 2, 0], [161, 98, 22, 2, 0], null, [164, 105, 22, 2, 0], [165, 110, 24, 2, 0], [169, 110, 24, 2, 0], null, null, [185, 116, 24, 2, 0], [188, 114, 24, 2, 0]]}, {"num": 8, "slug": "emitidas-faixa-etaria", "kind": "flow", "cats": [{"label": "60 a 69 anos", "color": "#2E7FC2"}, {"label": "70 a 79 anos", "color": "#FF6347"}, {"label": "80 a 89 anos", "color": "#FFD23F"}, {"label": "90 a 99 anos", "color": "#3D9970"}, {"label": "100 anos ou mais", "color": "#7B5EA7"}], "months": ["06/2025", "07/2025", "08/2025", "09/2025", "10/2025", "11/2025", "12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[9, 0, 2, 1, 0], [3, 3, 0, 0, 0], [3, 2, 0, 0, 0], [2, 4, 1, 0, 0], [6, 2, 3, 0, 0], [9, 3, 1, 0, 0], [4, 1, 1, 0, 0], [3, 6, 1, 0, 0], [3, 5, 0, 0, 0], [9, 7, 0, 0, 0], [10, 4, 0, 0, 0], [6, 1, 0, 0, 0], [4, 3, 0, 0, 0], [11, 0, 1, 0, 0], [2, 2, 0, 0, 0], [5, 0, 0, 0, 0]]}, {"num": 9, "slug": "emitidas-faixa-renda", "kind": "flow", "cats": [{"label": "Em situação de pobreza", "color": "#FF6347"}, {"label": "De baixa renda", "color": "#FFD23F"}, {"label": "Acima de meio salário-mínimo", "color": "#2E7FC2"}], "months": ["06/2025", "07/2025", "08/2025", "09/2025", "10/2025", "11/2025", "12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[0, 2, 10], [1, 2, 3], [0, 0, 5], [0, 1, 6], [0, 1, 10], [0, 0, 13], [0, 0, 6], [0, 4, 6], [0, 0, 8], [0, 0, 16], [0, 1, 13], [2, 0, 5], [0, 0, 7], [0, 1, 11], [0, 0, 4], [1, 0, 4]]}, {"num": 10, "slug": "validas-faixa-renda", "kind": "stock", "cats": [{"label": "Em situação de pobreza", "color": "#FF6347"}, {"label": "De baixa renda", "color": "#FFD23F"}, {"label": "Acima de meio salário-mínimo", "color": "#2E7FC2"}], "months": ["12/2025", "01/2026", "02/2026", "03/2026", "04/2026", "05/2026", "06/2026", "07/2026", "08/2026", "09/2026"], "values": [[6, 18, 253], [5, 23, 255], null, [5, 20, 268], [5, 19, 277], [6, 19, 280], null, null, [5, 19, 303], [5, 18, 305]]}]};
+const MES_NOME = {'01':'jan','02':'fev','03':'mar','04':'abr','05':'mai','06':'jun','07':'jul','08':'ago','09':'set','10':'out','11':'nov','12':'dez'};
+function fmtMes(m){const p=m.split('/');return MES_NOME[p[0]]+'/'+p[1];}
+function fmtNum(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+let YEAR='all';
+function monthsFiltered(sec){
+  return sec.months.map((m,i)=>({m:m,i:i})).filter(o=>YEAR==='all'||o.m.endsWith('/'+YEAR));
+}
+function renderChart(sec){
+  const items=monthsFiltered(sec);
+  const W=760,H=280,PL=44,PR=8,PT=26,PB=34;
+  const cw=W-PL-PR, ch=H-PT-PB;
+  let maxV=0;
+  items.forEach(o=>{const v=sec.values[o.i]; if(v){const t=v.reduce((a,b)=>a+b,0); if(t>maxV)maxV=t;}});
+  if(maxV===0)maxV=1;
+  const maxY=Math.ceil(maxV*1.15/5)*5;
+  const slot=cw/Math.max(items.length,1);
+  const bw=Math.min(46,slot*0.72);
+  let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Gráfico da série mensal">';
+  for(let g=0;g<=4;g++){const y=PT+ch-(ch*g/4);const val=Math.round(maxY*g/4);
+    s+='<line x1="'+PL+'" y1="'+y+'" x2="'+(W-PR)+'" y2="'+y+'" stroke="#E3EEF7" stroke-width="1"/>';
+    s+='<text x="'+(PL-6)+'" y="'+(y+4)+'" font-size="11" fill="#5A6B7A" text-anchor="end">'+val+'</text>';}
+  items.forEach((o,k)=>{
+    const x=PL+slot*k+(slot-bw)/2;
+    const v=sec.values[o.i];
+    if(!v){
+      s+='<rect x="'+x+'" y="'+(PT+ch-2)+'" width="'+bw+'" height="2" fill="#C9A227"/>';
+      s+='<text x="'+(x+bw/2)+'" y="'+(PT+ch-14)+'" font-size="11" fill="#8A6D00" text-anchor="middle">s/r</text>';
+    }else{
+      const total=v.reduce((a,b)=>a+b,0);
+      let yTop=PT+ch;
+      v.forEach((val,ci)=>{
+        const h=ch*val/maxY;
+        yTop-=h;
+        s+='<rect x="'+x+'" y="'+yTop+'" width="'+bw+'" height="'+h+'" fill="'+sec.cats[ci].color+'"><title>'+sec.cats[ci].label+': '+val+'</title></rect>';
+      });
+      if(total>0){s+='<text x="'+(x+bw/2)+'" y="'+(yTop-5)+'" font-size="12" font-weight="700" fill="#16324A" text-anchor="middle">'+total+'</text>';}
+    }
+    s+='<text x="'+(x+bw/2)+'" y="'+(H-12)+'" font-size="10.5" fill="#5A6B7A" text-anchor="middle" transform="rotate(-38 '+(x+bw/2)+' '+(H-12)+')">'+fmtMes(o.m)+'</text>';
+  });
+  s+='</svg>';
+  let legend='';
+  if(sec.cats.length>1){
+    legend='<div class="legend">'+sec.cats.map(c=>'<span><i style="background:'+c.color+'"></i>'+c.label+'</span>').join('')+'</div>';
+  }
+  document.getElementById('chart'+sec.num).innerHTML=legend+s;
+}
+function renderTable(sec){
+  const items=monthsFiltered(sec);
+  let h='<thead><tr><th>Mês</th>';
+  sec.cats.forEach(c=>{h+='<th>'+c.label+'</th>';});
+  if(sec.cats.length>1)h+='<th>Total</th>';
+  h+='</tr></thead><tbody>';
+  items.forEach(o=>{
+    const v=sec.values[o.i];
+    h+='<tr><td>'+fmtMes(o.m)+'</td>';
+    if(!v){
+      sec.cats.forEach(()=>{h+='<td class="sem">sem registro</td>';});
+      if(sec.cats.length>1)h+='<td class="sem">sem registro</td>';
+    }else{
+      v.forEach(val=>{h+='<td>'+fmtNum(val)+'</td>';});
+      if(sec.cats.length>1)h+='<td><b>'+fmtNum(v.reduce((a,b)=>a+b,0))+'</b></td>';
+    }
+    h+='</tr>';
+  });
+  h+='</tbody>';
+  if(sec.kind==='flow'){
+    const totals=sec.cats.map((c,ci)=>{
+      let t=0; sec.values.forEach(v=>{if(v)t+=v[ci];}); return t;
+    });
+    const gt=totals.reduce((a,b)=>a+b,0);
+    h+='<tfoot><tr><td>Total do período</td>';
+    totals.forEach(t=>{h+='<td>'+fmtNum(t)+'</td>';});
+    if(sec.cats.length>1)h+='<td>'+fmtNum(gt)+'</td>';
+    h+='</tr></tfoot>';
+  }
+  document.getElementById('table'+sec.num).innerHTML=h;
+}
+function renderAll(){DATA.sections.forEach(sec=>{renderChart(sec);renderTable(sec);});}
+function setYear(y,btn){YEAR=y;document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderAll();}
+renderAll();
+</script>
+</body>
+</html>
